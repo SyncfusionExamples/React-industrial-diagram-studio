@@ -11,9 +11,9 @@
     "bench": "node tests/bench.mjs"
   },
   "dependencies": {
-    "@syncfusion/ej2-base": "^36.1.32",
-    "@syncfusion/ej2-fluent2-theme": "^36.1.32",
-    "@syncfusion/ej2-react-diagrams": "^36.1.32",
+    "@syncfusion/ej2-base": "*",
+    "@syncfusion/ej2-fluent2-theme": "*",
+    "@syncfusion/ej2-react-diagrams": "*",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
