@@ -1,0 +1,31 @@
+{
+  "name": "industrial-diagram-studio",
+  "version": "0.1.0",
+  "description": "Reusable React diagram studio on Syncfusion Diagram, with an electrical and sensor schematic template",
+  "scripts": {
+    "test": "node tests/acceptance.mjs",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "build:single": "tsc && vite build --mode single",
+    "preview": "vite preview",
+    "bench": "node tests/bench.mjs"
+  },
+  "dependencies": {
+    "@syncfusion/ej2-base": "^36.1.32",
+    "@syncfusion/ej2-fluent2-theme": "^36.1.32",
+    "@syncfusion/ej2-react-diagrams": "^36.1.32",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright-core": "^1.63.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "type": "module",
+  "private": true
+}
